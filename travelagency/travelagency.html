@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Travelcode - Agence de voyages" />
+    <title>Travelcode - Agence de voyages</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="travelagency.css" />
+  </head>
+
+  <body>
+    <header class="sticky-top">
+      <nav class="navbar navbar-expand-lg" aria-label="Navigation principale">
+        <div class="container">
+          <a class="navbar-brand" href="#accueil">Travelcode</a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu-nav"
+            aria-controls="menu-nav"
+            aria-expanded="false"
+            aria-label="Afficher le menu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="menu-nav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="#accueil">Accueil</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#destinations">Destinations</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#circuits">Circuits</a>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="accueil">
+        <div
+          id="heroCarousel"
+          class="carousel slide carousel-fade"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#heroCarousel"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Image 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#heroCarousel"
+              data-bs-slide-to="1"
+              aria-label="Image 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#heroCarousel"
+              data-bs-slide-to="2"
+              aria-label="Image 3"
+            ></button>
+          </div>
+
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                src="images/rome.jpg"
+                class="d-block w-100 hero-img"
+                alt="Rome"
+              />
+              <span class="badge text-bg-success mb-2" id="badgehero"
+                >Départs garantis</span
+              >
+              <div class="carousel-caption">
+                <h1>Partez à l'aventure</h1>
+                <p>Des voyages sur mesure dans plus de 50 pays.</p>
+                <a href="#circuits" class="btn btn-hero btn-lg"
+                  >Voir les circuits</a
+                >
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <img
+                src="images/chine.jpg"
+                class="d-block w-100 hero-img"
+                alt="Chine"
+              />
+              <div class="carousel-caption">
+                <h1>La Chine authentique</h1>
+                <p>Temples, cuisine et traditions sur 10 jours.</p>
+                <a href="#circuits" class="btn btn-hero btn-lg"
+                  >Voir les circuits</a
+                >
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <img
+                src="images/kenya.jpg"
+                class="d-block w-100 hero-img"
+                alt="Kenya"
+              />
+              <div class="carousel-caption">
+                <h1>Safari au Kenya</h1>
+                <p>7 jours au cœur du Masai Mara.</p>
+                <a href="#circuits" class="btn btn-hero btn-lg"
+                  >Voir les circuits</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Précédent</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Suivant</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="container section" aria-labelledby="promo-titre">
+        <div class="promo p-4 p-md-5 rounded-4">
+          <div class="row align-items-center g-4">
+            <div class="col-12 col-md-8">
+              <span class="badge text-bg-warning mb-3">Offre limitée</span>
+              <h2 id="promo-titre" class="display-6 fw-bold">
+                Réservez tôt, voyagez malin
+              </h2>
+              <p class="lead mb-0">
+                Profitez de tarifs avantageux sur nos circuits au Japon, à Rome
+                et au Kenya.
+              </p>
+            </div>
+            <div class="col-12 col-md-4 text-md-end">
+              <a href="#contact" class="btn btn-light btn-lg"
+                >Demander un devis</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="destinations" class="container section">
+        <h2 class="text-center mb-4">Nos destinations</h2>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100 g-4">
+              <span
+                class="badge text-bg-danger position-absolute top-0 end-0 m-3"
+                >-15 %</span
+              >
+              <img
+                src="images/barcelone.jpg"
+                class="card-img-top"
+                alt="Image de Barcelone"
+              />
+              <div class="card-body">
+                <h3 class="card-title">Barcelone</h3>
+                <p class="card-text">
+                  With supporting text below as a natural lead-in to additional
+                  content.
+                </p>
+                <a href="#" class="btn btn-primary mt-auto">Voir nos offres</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100 g-4">
+              <span
+                class="badge text-bg-warning position-absolute top-0 end-0 m-3"
+                >New</span
+              >
+              <img
+                src="images/tokyo.jpg"
+                class="card-img-top"
+                alt="Image de Tokyo"
+              />
+              <div class="card-body">
+                <h3 class="card-title">Tokyo</h3>
+                <p class="card-text">
+                  With supporting text below as a natural lead-in to additional
+                  content.
+                </p>
+                <a href="#" class="btn btn-primary mt-auto">Voir nos offres</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100 g-4">
+              <span
+                class="badge text-bg-primary position-absolute top-0 end-0 m-3"
+                >Popular</span
+              >
+              <img
+                src="images/prague.jpg"
+                class="card-img-top"
+                alt="Image de Prague"
+              />
+              <div class="card-body">
+                <h3 class="card-title">Prague</h3>
+                <p class="card-text">
+                  With supporting text below as a natural lead-in to additional
+                  content.
+                </p>
+                <a href="#" class="btn btn-primary mt-auto">Voir nos offres</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="circuits" class="container section">
+        <h2 class="text-center mb-4">Nos voyages organisés</h2>
+
+        <div class="accordion" id="accordionVoyages">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#voyage1"
+                aria-expanded="true"
+                aria-controls="voyage1"
+              >
+                Week-end à Rome
+                <span class="badge text-bg-primary ms-2">3 jours</span>
+              </button>
+            </h3>
+            <div
+              id="voyage1"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#accordionVoyages"
+            >
+              <div class="accordion-body">
+                <p>
+                  3 jours pour découvrir le Colisée, la fontaine de Trevi et les
+                  ruelles du Trastevere.
+                </p>
+                <a href="#" class="btn btn-primary">Voir les détails</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#voyage2"
+                aria-expanded="false"
+                aria-controls="voyage2"
+              >
+                Circuit au Japon
+              </button>
+            </h3>
+            <div
+              id="voyage2"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionVoyages"
+            >
+              <div class="accordion-body">
+                <p>
+                  10 jours entre Tokyo, Kyoto et Osaka : temples, cuisine locale
+                  et trains rapides.
+                </p>
+                <a href="#" class="btn btn-primary">Voir les détails</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#voyage3"
+                aria-expanded="false"
+                aria-controls="voyage3"
+              >
+                Safari au Kenya
+              </button>
+            </h3>
+            <div
+              id="voyage3"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionVoyages"
+            >
+              <div class="accordion-body">
+                <p>
+                  7 jours dans la réserve du Masai Mara, avec hébergement en
+                  lodge et sorties guidées.
+                </p>
+                <a href="#" class="btn btn-primary">Voir les détails</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="container section">
+        <h2 class="text-center mb-4">Foire aux questions</h2>
+        <div class="accordion" id="accordionFaq">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#q1"
+              >
+                Comment réserver un voyage ?
+              </button>
+            </h3>
+            <div
+              id="q1"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#accordionFaq"
+            >
+              <div class="accordion-body">
+                Remplissez le formulaire de contact, nous vous rappelons sous 24
+                h.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#q2"
+              >
+                Puis-je annuler ?
+              </button>
+            </h3>
+            <div
+              id="q2"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionFaq"
+            >
+              <div class="accordion-body">
+                Oui, jusqu'à 14 jours avant le départ.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container section" id="contact">
+        <h2 class="text-center mb-4">Contactez-nous</h2>
+
+        <div class="row justify-content-center">
+          <div class="col-12 col-md-8 col-lg-6">
+            <form action="#" method="post">
+              <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                  <label for="nom" class="form-label">Nom</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="nom"
+                    name="nom"
+                    required
+                  />
+                </div>
+                <div class="col-md-6">
+                  <label for="prenom" class="form-label">Prénom</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="prenom"
+                    name="prenom"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  id="email"
+                  name="email"
+                  placeholder="nom@exemple.com"
+                  required
+                />
+              </div>
+
+              <div class="mb-3">
+                <label for="sujet" class="form-label"
+                  >Destination qui vous intéresse</label
+                >
+                <select class="form-select" id="destination" name="destination">
+                  <option selected disabled value="">Choisir...</option>
+                  <option>Rome</option>
+                  <option>Japon</option>
+                  <option>Kenya</option>
+                </select>
+              </div>
+
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea
+                  class="form-control"
+                  id="message"
+                  name="message"
+                  rows="4"
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-check mb-3">
+                <input
+                  class="form-check-input"
+                  type="checkbox"
+                  id="newsletter"
+                  name="newsletter"
+                />
+                <label class="form-check-label" for="newsletter">
+                  Je souhaite recevoir la newsletter
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary w-100">
+                Envoyer
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+      <div class="container">
+        <div class="row align-items-center gy-3">
+          <div class="col-12 col-md-6 text-center text-md-start">
+            <p class="mb-0">&copy; 2026 Travelcode. Tous droits réservés.</p>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <ul
+              class="list-unstyled d-flex justify-content-center justify-content-md-end gap-3 mb-0"
+            >
+              <li>
+                <a
+                  href="https://facebook.com"
+                  class="text-white fs-4"
+                  aria-label="Facebook"
+                >
+                  <i class="bi bi-facebook"></i>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://instagram.com"
+                  class="text-white fs-4"
+                  aria-label="Instagram"
+                >
+                  <i class="bi bi-instagram"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://x.com" class="text-white fs-4" aria-label="X">
+                  <i class="bi bi-twitter-x"></i>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://linkedin.com"
+                  class="text-white fs-4"
+                  aria-label="LinkedIn"
+                >
+                  <i class="bi bi-linkedin"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
